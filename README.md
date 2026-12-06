@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎂 Website Quà Tặng Chúc Mừng Sinh Nhật (Miễn Phí 100%)
 
 Website chúc mừng sinh nhật tương tác gồm:
@@ -23,3 +24,8 @@ Website chúc mừng sinh nhật tương tác gồm:
 ### Cách 2: Gửi link kèm lời chúc trực tiếp (`?d=...`) không cần sửa code
 - Ngay trên web đã up GitHub Pages, bấm **⚙️** sửa lời chúc bất kỳ → bấm **Lấy Link & QR Trái Tim** → chọn **Link kèm lời chúc (`?d=...`)** → Copy link hoặc tải mã QR Trái Tim gửi cho người nhận. Khi họ quét mã QR, toàn bộ lời chúc đã setup sẽ tự động hiển thị!
 
+=======
+"# shopscr"  
+# codenest
+# love
+>>>>>>> c56d407275970b81095e9c9f4529ad4595f2c366
